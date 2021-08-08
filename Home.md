@@ -1,0 +1,2 @@
+PassPing was designed for strong security! Made simple to be simple! Strong passwords and a place to storage them.
+I made it to help peapole made strong passwords and to do not forget them (as long as they have the 'pass.txt' file).
